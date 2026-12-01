@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>O Caderno da Dona Neide</title>
+<meta name="description" content="200 perguntas para treinar a memória, com as respostas explicadas. Letra grande, para imprimir ou fazer no celular.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Baloo+2:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--azul:#0B1B4D;--azul2:#2B58C8;--lapis:#FFC21A;--caneta:#E5322B;--giz:#FFF6E3;--creme:#FFF8EC;--tinta:#1A1830;--verde:#2FA35B}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Baloo 2",system-ui,sans-serif;background:var(--creme);color:var(--tinta);font-size:19px;line-height:1.45}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+.cta{display:inline-block;background:var(--caneta);color:#fff;text-decoration:none;font-weight:800;font-size:22px;padding:18px 34px;border-radius:16px;border:3px solid var(--tinta);box-shadow:0 6px 0 var(--tinta);transition:transform .12s}
+.cta:hover{transform:translateY(-2px)}
+.cta:active{transform:translateY(3px);box-shadow:0 3px 0 var(--tinta)}
+.mini{font-size:15px;opacity:.85;margin-top:10px}
+/* hero */
+.hero{background:radial-gradient(circle at 70% 40%,var(--azul2),var(--azul) 70%);color:var(--giz);padding:56px 0 64px;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:32px;align-items:center}
+.kicker{font-weight:800;color:var(--lapis);letter-spacing:.06em;font-size:16px}
+h1{font-family:Anton,sans-serif;font-weight:400;font-size:clamp(44px,7vw,82px);line-height:1;margin:10px 0 14px;color:#fff}
+h1 span{color:var(--lapis)}
+.hero p.lead{font-size:22px;max-width:30ch;margin-bottom:26px}
+.price{font-family:Anton,sans-serif;font-size:42px;color:#fff;margin:6px 0 18px}
+.price s{font-family:"Baloo 2";font-size:20px;opacity:.7;margin-right:10px}
+.hero img{width:100%;max-width:330px;justify-self:center;border-radius:10px;transform:rotate(3deg);box-shadow:-14px 18px 0 rgba(0,0,0,.28),0 0 0 4px #fff}
+.pages{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:6px}
+.pages img{width:100%;border-radius:10px;border:2.5px solid var(--tinta);box-shadow:0 6px 0 var(--tinta);background:#fff}
+.pages figcaption{font-weight:700;font-size:16px;text-align:center;margin-top:8px}
+.neide-mini{width:120px;float:right;margin:-10px 0 0 16px}
+/* sections */
+section{padding:64px 0}
+h2{font-family:Anton,sans-serif;font-weight:400;font-size:clamp(32px,4.4vw,48px);line-height:1.05;margin-bottom:12px}
+.sub{font-size:20px;max-width:60ch;margin-bottom:30px}
+/* demo */
+.demo{background:#fff;border:3px solid var(--tinta);border-radius:22px;padding:26px;max-width:640px;box-shadow:0 8px 0 var(--tinta)}
+.demo .cap{display:inline-block;background:var(--lapis);font-weight:800;font-size:14px;padding:2px 12px;border-radius:99px;margin-bottom:10px}
+.demo h3{font-size:24px;margin-bottom:16px}
+.opt{display:flex;gap:12px;align-items:center;width:100%;text-align:left;font:inherit;font-weight:700;font-size:20px;background:var(--creme);border:2.5px solid var(--tinta);border-radius:14px;padding:12px 16px;margin-bottom:10px;cursor:pointer;color:var(--tinta)}
+.opt b{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--caneta);color:#fff;flex:none}
+.opt.ok{background:#DFF5E3;border-color:var(--verde)}.opt.ok b{background:var(--verde)}
+.opt.no{background:#FDE2E0;opacity:.75}
+.exp{display:none;margin-top:8px;background:#FFF0C2;border-radius:12px;padding:12px 16px;font-size:18px}
+.exp.on{display:block}
+.dots{display:flex;gap:8px;margin-top:18px}
+.dots button{font:inherit;font-weight:800;border:2px solid var(--tinta);background:#fff;border-radius:99px;padding:4px 14px;cursor:pointer}
+.dots button.on{background:var(--tinta);color:#fff}
+/* inside */
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:#fff;border:2.5px solid var(--tinta);border-radius:18px;padding:22px}
+.card .n{font-family:Anton,sans-serif;font-size:40px;color:var(--caneta);line-height:1}
+.chap{display:grid;grid-template-columns:repeat(2,1fr);gap:10px 26px;counter-reset:c}
+.chap li{list-style:none;display:flex;gap:12px;align-items:center;font-weight:700;font-size:19px;padding:8px 0;border-bottom:1.5px dashed #0002}
+.chap li::before{counter-increment:c;content:counter(c);display:inline-grid;place-items:center;width:32px;height:32px;border-radius:9px;background:var(--azul2);color:#fff;font-size:16px;flex:none}
+.alt{background:var(--giz)}
+details{background:#fff;border:2.5px solid var(--tinta);border-radius:16px;padding:16px 20px;margin-bottom:12px}
+summary{font-weight:800;cursor:pointer;font-size:20px}
+details p{margin-top:8px}
+.final{background:var(--azul);color:var(--giz);text-align:center}
+.final h2{color:#fff}
+.final .price{color:var(--lapis)}
+footer{text-align:center;font-size:14px;padding:26px 0 40px;opacity:.7}
+@media (max-width:760px){
+ .hero .wrap{grid-template-columns:1fr}.hero img{max-width:220px;order:-1}
+ .grid3,.chap{grid-template-columns:1fr}
+ body{font-size:18px}
+}
+@media (max-width:760px){.pages{grid-template-columns:1fr 1fr}.neide-mini{width:80px}}
+.yt{display:inline-block;background:#FF0000;color:#fff;text-decoration:none;font-weight:800;font-size:17px;padding:10px 20px;border-radius:12px;opacity:1}
+</style>
+</head>
+<body>
+
+<header class="hero">
+ <div class="wrap">
+  <div>
+   <div class="kicker">DO CANAL PASSOU OU REPETIU?</div>
+   <h1>O CADERNO DA <span>DONA NEIDE</span></h1>
+   <p class="lead">200 perguntas para treinar a memória, cada uma com a resposta explicada. Letra grande, para imprimir ou fazer no celular.</p>
+   <div class="price"><s>R$ 29,90</s>R$ 14,90</div>
+   <a class="cta" href="#comprar" data-checkout>QUERO O MEU CADERNO</a>
+   <div class="mini">E-book em PDF · acesso imediato · garantia de 7 dias</div>
+  </div>
+  <img class="cover" src="capa_600.jpg" alt="Capa do Caderno da Dona Neide">
+ </div>
+</header>
+
+<section>
+ <div class="wrap">
+  <img class="neide-mini" src="neide.png" alt="Dona Neide"><h2>EXPERIMENTE UMA PERGUNTA</h2>
+  <p class="sub">É assim no caderno: você escolhe a resposta e depois confere a explicação no gabarito.</p>
+  <div class="demo" id="demo">
+   <span class="cap" id="dcap"></span>
+   <h3 id="dq"></h3>
+   <div id="dopts"></div>
+   <div class="exp" id="dexp"></div>
+   <div class="dots" id="ddots"></div>
+  </div>
+ </div>
+</section>
+
+
+<section>
+ <div class="wrap">
+  <h2>VEJA POR DENTRO</h2>
+  <p class="sub">Cada capítulo abre com uma dica da Dona Neide. As perguntas vêm em cartões com caixinhas, e o gabarito explica cada resposta.</p>
+  <div class="pages">
+   <figure><img src="pag_3.jpg" alt="Abertura do capítulo 1"><figcaption>Abertura do capítulo</figcaption></figure>
+   <figure><img src="pag_4.jpg" alt="Página de perguntas"><figcaption>Perguntas com caixinhas</figcaption></figure>
+   <figure><img src="pag_74.jpg" alt="Gabarito comentado"><figcaption>Gabarito comentado</figcaption></figure>
+  </div>
+ </div>
+</section>
+<section class="alt">
+ <div class="wrap">
+  <h2>O QUE TEM DENTRO</h2>
+  <p class="sub">Um capítulo por dia, sem pressa. Dá para fazer sozinho ou com a família.</p>
+  <div class="grid3">
+   <div class="card"><div class="n">200</div><b>perguntas</b><br>de fácil a difícil, em 10 capítulos de 20.</div>
+   <div class="card"><div class="n">200</div><b>explicações</b><br>no gabarito comentado: você aprende o porquê de cada resposta.</div>
+   <div class="card"><div class="n">75</div><b>páginas</b><br>com letra grande e caixinhas para marcar, mais a folha de notas.</div>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <h2>OS 10 CAPÍTULOS</h2>
+  <ul class="chap">
+   <li>Escola de antigamente</li><li>Português sem medo</li><li>Matemática de cabeça</li><li>Geografia do Brasil e do mundo</li>
+   <li>História do Brasil</li><li>Corpo humano e saúde</li><li>Bichos e natureza</li><li>Palavras da vovó</li>
+   <li>Verdade ou mito?</li><li>Pegadinhas para a família</li>
+  </ul>
+ </div>
+</section>
+
+<section class="alt">
+ <div class="wrap">
+  <h2>DÚVIDAS</h2>
+  <details><summary>Como recebo o caderno?</summary><p>Logo depois do pagamento chega um e-mail com o link para baixar o PDF. Pelo Pix, é na hora.</p></details>
+  <details><summary>Consigo usar no celular?</summary><p>Sim. O PDF abre no celular, no tablet e no computador. Se preferir papel, é só imprimir: as páginas foram feitas para isso.</p></details>
+  <details><summary>As respostas são confiáveis?</summary><p>Cada pergunta foi conferida em fontes como IBGE, Ministério da Saúde, dicionários e enciclopédias, e são as mesmas que usamos nos vídeos do canal.</p></details>
+  <details><summary>E se eu não gostar?</summary><p>Você tem 7 dias de garantia. Se não gostar, pede o reembolso e recebe o dinheiro de volta.</p></details>
+ </div>
+</section>
+
+<section class="final" id="comprar">
+ <div class="wrap">
+  <h2>TREINE A MEMÓRIA UM POUCO POR DIA</h2>
+  <p class="sub" style="margin:0 auto 10px">200 perguntas, 200 explicações e a folha de notas para ver você melhorar.</p>
+  <div class="price"><s>R$ 29,90</s>R$ 14,90</div>
+  <a class="cta" href="#comprar" data-checkout>QUERO O MEU CADERNO</a>
+  <div class="mini">Pagamento único · Pix, cartão ou boleto · garantia de 7 dias</div>
+ </div>
+</section>
+
+<footer><a class="yt" href="https://www.youtube.com/@passouourepetiu" target="_blank" rel="noopener">▶ Assista aos quizzes da Dona Neide no YouTube</a><br><br>© Passou ou Repetiu? · Um passatempo educativo. Não substitui orientação médica.</footer>
+
+<script>
+// Troque pelo link do checkout da Kiwify quando o produto estiver criado:
+const CHECKOUT = "https://pay.kiwify.com.br/VJ0PbL3";
+document.querySelectorAll("[data-checkout]").forEach(a => { if (CHECKOUT) a.href = CHECKOUT; });
+const Q = [
+ {cap:"Escola de antigamente", q:"Qual é a capital do Espírito Santo?", opts:["Vitória","Serra","Vila Velha"], ans:0,
+  exp:"Vitória é a capital capixaba e fica numa ilha. Vila Velha e Serra são cidades vizinhas."},
+ {cap:"Corpo humano e saúde", q:"Qual destes chás tem cafeína?", opts:["Chá de camomila","Chá de erva-doce","Chá verde"], ans:2,
+  exp:"O chá verde vem da mesma planta do chá preto, e ela tem cafeína. Camomila e erva-doce não têm."},
+ {cap:"Pegadinhas para a família", q:"O que pesa mais: um quilo de ferro ou um quilo de algodão?", opts:["O ferro","O algodão","Os dois pesam igual"], ans:2,
+  exp:"Um quilo é um quilo! O algodão só ocupa muito mais espaço."}
+];
+let cur = 0;
+function show(i){
+ cur = i; const d = Q[i];
+ dcap.textContent = d.cap; dq.textContent = d.q; dexp.className = "exp"; dexp.textContent = "";
+ dopts.innerHTML = "";
+ d.opts.forEach((o,j) => {
+  const b = document.createElement("button"); b.className = "opt"; b.innerHTML = `<b>${"ABC"[j]}</b>${o}`;
+  b.onclick = () => {
+   [...dopts.children].forEach((x,k) => x.classList.add(k === d.ans ? "ok" : "no"));
+   dexp.textContent = (j === d.ans ? "Acertou! " : "Quase! ") + d.exp; dexp.className = "exp on";
+  };
+  dopts.appendChild(b);
+ });
+ [...ddots.children].forEach((x,k) => x.classList.toggle("on", k === i));
+}
+Q.forEach((_,i) => { const b = document.createElement("button"); b.textContent = "Pergunta " + (i+1); b.onclick = () => show(i); ddots.appendChild(b); });
+show(0);
+</script>
+</body>
+</html>
